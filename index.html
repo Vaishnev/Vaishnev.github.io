@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishnev AP, full-stack engineer</title>
+<meta name="description" content="Full-stack engineer, backend-first. Payment flows, data pipelines, production backends and AI features, shipped across 8 client projects.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vaishnev.github.io/">
+<meta property="og:title" content="Vaishnev AP · Full-stack engineer">
+<meta property="og:description" content="Full-stack engineer, backend-first. Payment flows, data pipelines, production backends and AI features, shipped across 8 client projects.">
+<meta property="og:image" content="https://vaishnev.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vaishnev AP, full-stack engineer, building for scale and surprises.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vaishnev.github.io/og.jpg">
+<meta name="theme-color" content="#050407">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<canvas class="scene" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <div class="container bar-in">
+    <a class="mark" href="#top" aria-label="Vaishnev AP, back to top">Vaishnev<span>.AP</span></a>
+    <nav class="nav" aria-label="Sections">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+      <a href="#about" data-sections="about">About</a>
+      <a href="#work" data-sections="work projects recognition">Work</a>
+      <a href="#career" data-sections="reviews career">Experience</a>
+      <a href="#contact" data-sections="contact">Contact</a>
+      </div>
+      <a class="btn btn-s" href="./resume/Vaishnev_AP_Resume.pdf" download>Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="top" class="hero" data-route="/" data-chapter="0">
+  <div class="hero-stage">
+    <div class="container hero-top">
+      <p class="hero-kicker">Software engineer · 2 years · backend-first</p>
+          <h1 class="hero-h1"><span class="visually-hidden">Vaishnev AP, </span><span class="hero-title">Full-stack engineer,<br><span class="dim">building for scale and surprises.</span></span></h1>
+          <p class="hero-line">I design the APIs, queues and payment flows that keep products running in production, then build the screens people use on top.</p>
+          <ul class="hero-tags" aria-label="What I work on"><li>Backend</li><li>Full-stack</li><li>Data</li><li>AI features</li></ul>
+          <div class="actions">
+        <a class="btn" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="./resume/Vaishnev_AP_Resume.pdf" download>Resume (PDF)</a>
+      </div>
+    </div>
+    <div class="me">
+      <img class="me-img" src="./me-cut.webp" alt="Vaishnev AP, waist-up, in a light shirt" width="1000" height="1080">
+      <canvas class="me-sketch" aria-hidden="true"></canvas>
+    </div>
+    <p class="hero-name" aria-hidden="true" data-text="VAISHNEV">VAISHNEV</p>
+  </div>
+</section>
+
+<section id="about" class="about" data-route="/about">
+  <div class="container about-in">
+    <div class="about-copy">
+      <h2 class="visually-hidden">About</h2>
+      <p class="about-lead">I build the systems businesses can’t afford to break.</p>
+      <p class="about-text">In 2 years across 8 client projects, I’ve shipped payment flows, data pipelines and production backends for teams across six industries, from fintech and crypto to manufacturing, often on a stack I learned that same week. I work across data and AI too: Snowflake data pipelines, and an AI tool that reviews code and estimates effort.</p>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>SDE I, RootQuotient Technologies</dd></div>
+        <div><dt>Based</dt><dd>Chennai, home in Pollachi</dd></div>
+        <div><dt>Studied</dt><dd>B.E. CSE, PSG College of Technology</dd></div>
+      </dl>
+    </div>
+    <div class="about-side">
+      <div class="console" aria-label="Try an endpoint">
+        <div class="console-bar">
+        <div class="console-tabs" role="tablist" aria-label="About me">
+          <button type="button" role="tab" aria-selected="true" data-ep="me" data-simple="About me" data-json="GET /me">About me</button>
+          <button type="button" role="tab" aria-selected="false" data-ep="stack" data-simple="Skills" data-json="GET /stack">Skills</button>
+        </div>
+        <div class="console-view" role="group" aria-label="View">
+          <button type="button" aria-pressed="true" data-view="simple">Simple</button>
+          <button type="button" aria-pressed="false" data-view="json">JSON</button>
+        </div>
+        </div>
+<div class="console-out" role="tabpanel" tabindex="0"></div>
+        <p class="console-foot"><span class="ok">200 OK</span><span class="foot-note">Developer? Switch to JSON.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="reel" data-route="/work" data-chapter="1">
+  <div class="reel-sticky">
+    <div class="container head-row">
+      <h2 class="section-title">Shipped to production.</h2>
+      <p class="head-note">Client work at RootQuotient since 2025. Keep scrolling to move through it.</p>
+    </div>
+    <div class="reel-ride">
+    <div class="reel-track">
+      <article class="card" data-flow="Upload the sheet|Check structure|Check data|Match key terms|Import with live progress">
+        <p class="card-req"><span class="m">POST</span><span class="r">/key-terms/import</span><span class="s">201</span></p>
+        <p class="card-n" aria-hidden="true">01</p>
+        <h3>Bulk key-term import for hedge funds</h3>
+        <p class="card-body">Legal teams load an agreement’s key terms from one Excel sheet. Three validation stages catch bad rows before anything is saved, and progress streams live to the browser.</p>
+        <p class="stack">Ruby on Rails, React, TypeScript, PostgreSQL, AWS S3, RSpec</p>
+        <template class="card-more"><p class="case-ind">Legal-tech</p><h4>The problem</h4><p>Legal staff entered each agreement’s key terms (fees, thresholds, margin rules) one at a time. A spreadsheet upload had to make this fast without letting bad data corrupt records.</p><h4>What I built</h4><ul class="case-list"><li>Owned the bulk-import feature end to end, from the Rails API to the React upload experience.</li><li>Designed a layered validation pipeline that catches structural, data and key-term errors before a single record is written, and reports every issue at row level in one pass.</li><li>Engineered an idempotent, transactional import: re-uploads update cleanly instead of duplicating, and a failure never leaves half-written data.</li><li>Delivered real-time progress streaming with Server-Sent Events, solving browser authentication limits along the way.</li><li>Abstracted file storage behind a single service, taking the feature to S3-backed production.</li><li>Backed it with a comprehensive RSpec suite covering failure paths, authentication and storage.</li></ul><h4>Hardest problem I solved</h4><p>Live progress broke in production: browsers can’t attach auth headers to a Server-Sent Events stream. I designed a scoped cookie-token fallback for that single endpoint and locked down credentialed CORS, coordinating the fix across the API and the React app.</p></template>
+      </article>
+      <article class="card" data-flow="Pick bookings|Check the salon’s Stripe account|Take payment|Webhook confirms it|Update register and send receipt">
+        <p class="card-req"><span class="m">POST</span><span class="r">/bookings/checkout</span><span class="s">200</span></p>
+        <p class="card-n" aria-hidden="true">02</p>
+        <h3>Spa and salon booking platform</h3>
+        <p class="card-body">Payments, cash register and messaging for a multi-tenant booking platform. Each salon is paid through Stripe Connect, and emails, SMS and PDF receipts run on background queues.</p>
+        <p class="stack">Node.js, Express, TypeScript, PostgreSQL, Redis, BullMQ, Stripe</p>
+        <template class="card-more"><p class="case-ind">Beauty &amp; wellness</p><h4>The problem</h4><p>Spas and salons needed their own space on one platform, with staff, services, deposits and cancellation rules, plus card payments and customer messaging.</p><h4>What I built</h4><ul class="case-list"><li>Architected Stripe Connect payments for a multi-tenant platform, so every salon is paid directly while the platform controls when payments can go live.</li><li>Built the checkout engine: multi-booking payments, tips, QR payment links and the business rules for changing bookings.</li><li>Designed a self-managing daily cash register that opens, closes and carries balances over on its own.</li><li>Launched subscription billing on Stripe for SMS and email credit packs, with a complete payment and credit ledger.</li><li>Re-engineered customer messaging and PDF receipts onto background queues, keeping the booking API responsive.</li><li>Shipped the back-office APIs platform operators use to onboard and manage businesses.</li></ul><h4>Hardest problem I solved</h4><p>A salon’s Stripe account is approved asynchronously, so the redirect back to the app can’t be trusted. I made Stripe’s webhooks the single source of truth, processed reliably through a queue, and added a capability check that guards every payment.</p></template>
+      </article>
+      <article class="card" data-flow="Withdrawal request|Queue the token burn|Provider confirms funds|Pay to bank or wallet|Mark complete">
+        <p class="card-req"><span class="m">POST</span><span class="r">/withdrawals</span><span class="s">202</span></p>
+        <p class="card-n" aria-hidden="true">03</p>
+        <h3>Token-to-cash withdrawals</h3>
+        <p class="card-body">Investors cash out platform tokens to a bank account or crypto wallet. Background jobs and duplicate-proof webhooks make sure no payout happens twice, even when steps fail and retry.</p>
+        <p class="stack">NestJS, TypeScript, BullMQ, Redis, React, BitGo</p>
+        <template class="card-more"><p class="case-ind">Fintech · Crypto</p><h4>The problem</h4><p>Cashing out touches the blockchain, a custody provider, banks and exchanges. Any step can fail or fire twice, and the system must never pay out twice or lose track of a half-finished withdrawal.</p><h4>What I built</h4><ul class="case-list"><li>Owned the platform’s withdrawal engine end to end, turning tokens into bank money or crypto through one unified workflow.</li><li>Architected a resilient, queue-driven pipeline so long-running blockchain and banking steps never block the investor.</li><li>Made every money movement idempotent: retries, duplicate webhooks and partial failures can never cause a double payout.</li><li>Designed webhook orchestration that tells withdrawals apart from deposits, closing a gap that could have minted tokens by mistake.</li><li>Unified the fiat and crypto flows into a single module, and delivered the React withdrawal experience on top.</li></ul><h4>Hardest problem I solved</h4><p>Withdrawals pause mid-flight and resume on external webhooks, so duplicates and retries risked paying out twice. I re-architected the flow into status-guarded phases, reused in-flight burn orders and attached idempotency keys to every provider call, making payouts exactly-once in practice.</p></template>
+      </article>
+      <article class="card" data-flow="Check admin role|Validate request|Create login account|Save in one transaction|Roll back on failure">
+        <p class="card-req"><span class="m">PUT</span><span class="r">/grid-operator-staff/:id</span><span class="s">200</span></p>
+        <p class="card-n" aria-hidden="true">04</p>
+        <h3>Utility portal for an energy platform</h3>
+        <p class="card-body">Staff accounts and customer analytics for utility companies on a smart-home energy platform. Account changes stay in sync between the database and the login service, rolling back if either fails.</p>
+        <p class="stack">Node.js, TypeScript, Express, PostgreSQL, Prisma, AWS Lambda, Cognito</p>
+        <template class="card-more"><p class="case-ind">Energy</p><h4>The problem</h4><p>Utility companies want appliance-level energy insights for their own customers only. Households want energy and cost goals that alert them before they overspend.</p><h4>What I built</h4><ul class="case-list"><li>Designed the data model and APIs that opened the platform to utility companies, from staff accounts to the regions they serve.</li><li>Built the complete staff-management API (onboarding, search, editing, archiving), integrated with AWS Cognito sign-in.</li><li>Delivered multi-tenant analytics, so each utility sees appliance-level insights for its own customers only.</li><li>Engineered timezone-correct energy and cost goals that alert customers the moment they cross a limit.</li><li>Backed the work with extensive automated test coverage across services and APIs.</li></ul><h4>Hardest problem I solved</h4><p>Staff accounts live in two systems, the database and AWS Cognito, and an edit could succeed in one and fail in the other. I designed compensating logic: snapshot the record, run the Cognito calls together, and restore the snapshot in a transaction if anything fails, so the two never drift apart.</p></template>
+      </article>
+      <article class="card" data-flow="Approve rules|Request a batch|Extract as of a timestamp|Refresh dynamic tables|Verify against production">
+        <p class="card-req"><span class="m">CALL</span><span class="r">SP_REQUEST_BATCH</span><span class="s">200</span></p>
+        <p class="card-n" aria-hidden="true">05</p>
+        <h3>Auditable AI-assisted data migration</h3>
+        <p class="card-body">The Snowflake engine moving an industrial manufacturer’s ERP master data into SAP. Business-approved, AI-drafted rules drive every run, and each run is reproducible and verified against production.</p>
+        <p class="stack">Snowflake, Snowpark Python, Dynamic Tables, SQL API</p>
+        <template class="card-more"><p class="case-ind">Manufacturing</p><h4>The problem</h4><p>The client is moving material and customer master data from Oracle EBS into SAP across several business units. Records were chosen with hand-written SQL and spreadsheets, with no way to prove the extracted data was complete and matched production at a given moment.</p><h4>What I built</h4><ul class="case-list"><li>As the sole Snowflake engineer, architected the extraction engine in Snowpark Python and SQL: approved rules select every record, each choice is traceable, and every run is frozen as a reproducible snapshot.</li><li>Designed point-in-time extraction against production through Snowflake’s SQL API, with credentials sealed in Snowflake secrets behind a locked-down network rule.</li><li>Built an asynchronous run pipeline (extraction, dynamic-table refresh, production sample checks, deltas and fill-rate analysis) that keeps the app responsive through multi-minute runs.</li><li>Re-architected the platform for DEV, TEST and PROD: cleared out legacy clutter, restructured it into five schemas, hardened access roles and packaged it as deployable code with smoke, regression and security tests.</li><li>Traced slow summary screens to compile time from nested views rather than compute, and fixed them with pre-computed cache tables.</li></ul><h4>Hardest problem I solved</h4><p>Business users needed every extraction to be reproducible “as of” a specific moment, but the source arrived through a share with no Time Travel. I designed a path that rewrites the rule SQL to read each source table at a timestamp and runs it on production through the SQL API, freezing results into per-run snapshots that feed incremental dynamic tables. Any run can now be re-checked, compared with another and proven against production.</p></template>
+      </article>
+      <article class="card" data-flow="Sign in|Check trial and company|Validate|Save in a transaction|Provision the login">
+        <p class="card-req"><span class="m">POST</span><span class="r">/companies/current/users</span><span class="s">201</span></p>
+        <p class="card-n" aria-hidden="true">06</p>
+        <h3>GST-ready accounting backend</h3>
+        <p class="card-body">Company onboarding and user management for a small-business accounting product in India: GST verification, multi-company memberships and logins provisioned on a shared sign-in service.</p>
+        <p class="stack">NestJS, TypeScript, PostgreSQL, Prisma, Zod, Vitest</p>
+        <template class="card-more"><h4>The problem</h4><p>Small Indian businesses need accounting that understands GST. Each new customer has to be verified against the government GST register and set up with branches, warehouses and staff, with every customer’s data kept separate.</p><h4>What I built</h4><ul class="case-list"><li>Built the onboarding backbone of a GST-aware accounting product: company setup, live GST verification, branches and warehouses.</li><li>Protected a paid government lookup with a race-proof cooldown, so simultaneous requests can never spend the quota twice.</li><li>Drove the data-model migration from “one user, one company” to multi-company memberships, without breaking sign-in or data integrity.</li><li>Integrated the product with a shared identity service through secure service-to-service provisioning.</li><li>Hardened authentication end to end: account lockouts, single active sessions, transactional writes and trial-expiry enforcement.</li></ul><h4>Hardest problem I solved</h4><p>Simultaneous requests could slip past the GST lookup cooldown and spend the paid quota twice, a classic race condition. I replaced read-then-write with a single atomic claim in the database before the external call, and applied the same thinking with a Postgres advisory lock so per-company user IDs never collide.</p></template>
+      </article>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="feature" data-route="/projects/cr-mentor" data-chapter="2">
+  <div class="container bento">
+    <div class="b-intro">
+      <p class="win-badge"><span aria-hidden="true">🏆</span> 1st place · BuildNEXT Hackathon 2025 · Rootquotient</p>
+      <h2 class="section-title b-title">CR-Mentor</h2>
+      <p class="b-lead">Won Rootquotient’s BuildNEXT Hackathon in two days with five-person Team CBC. Presented as the <b>Work Item Automation System</b>: four AI agents that review pull requests, learn each developer’s patterns, answer team questions and predict how long new work will take.</p>
+      <div class="orbit" role="group" aria-label="The four AI agents">
+        <svg class="orbit-ring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 100 100"><ellipse cx="50" cy="46" rx="44" ry="30" /></svg>
+        <span class="orbit-core" aria-hidden="true">CR</span>
+        <button type="button" class="agent" data-desc="Reviews every pull request and posts its feedback right on the PR.">PR review</button>
+        <button type="button" class="agent" data-desc="Reads the commit history to learn each developer’s habits and strengths.">Commit patterns</button>
+        <button type="button" class="agent" data-desc="Answers the team’s questions from everything the agents have learned.">Knowledge chat</button>
+        <button type="button" class="agent" data-desc="Predicts hours for new tasks from similar past work. The part I built.">Effort estimation</button>
+        <p class="orbit-desc" aria-live="polite"></p>
+      </div>
+      <p class="stack">TypeScript, React, Koa, Mastra, PostgreSQL with pgvector, OpenAI, DeepSeek, GitHub and Azure DevOps</p>
+    </div>
+    <div class="b-photos">
+      <div class="hack-photos">
+        <div class="polaroid p-stage" role="button" tabindex="0" aria-pressed="false" aria-label="Photo: receiving the first prize at BuildNEXT 2025. Press to flip it over.">
+          <div class="pol-inner">
+            <div class="face front">
+              <img src="./hack-stage.webp" alt="Team CBC receiving the BuildNEXT 2025 first prize cheque" width="1400" height="787" loading="lazy">
+              <span class="cap" aria-hidden="true">the moment · BuildNEXT 2025 <span class="flip-hint">↻</span></span>
+            </div>
+            <div class="face back">
+              <p class="note">BuildNEXT Hackathon 2025<br>Team CBC takes 1st place 🏆<br>built in 2 days · ₹25,000 prize</p>
+              <button type="button" class="open-full" data-full="./hack-stage.webp" data-alt="Team CBC receiving the BuildNEXT 2025 first prize cheque">open full size ↗</button>
+            </div>
+          </div>
+        </div>
+        <div class="polaroid p-team" role="button" tabindex="0" aria-pressed="false" aria-label="Photo: Team CBC with the first prize. Press to flip it over.">
+          <div class="pol-inner">
+            <div class="face front">
+              <img src="./hack-team.webp" alt="Vaishnev with Team CBC holding the ₹25,000 first prize cheque" width="900" height="1125" loading="lazy">
+              <span class="cap" aria-hidden="true">Team CBC · 1st prize 🏆 <span class="flip-hint">↻</span></span>
+            </div>
+            <div class="face back">
+              <p class="note">Team CBC<br>CR-Mentor: AI that reviews code and estimates effort<br>Rootquotient · Nov 2025</p>
+              <button type="button" class="open-full" data-full="./hack-team.webp" data-alt="Vaishnev with Team CBC holding the ₹25,000 first prize cheque">open full size ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="b-problem hack-col">
+      <h3 class="hack-h">The problem</h3>
+      <p>Code review feedback is generic, and lessons from past reviews get lost. Effort estimates are guesses that ignore how long similar work really took.</p>
+    </div>
+    <div class="b-flow hack-col">
+      <h3 class="hack-h">How it works</h3>
+      <ol class="flow b-steps">
+        <li style="--k:0"><span>A pull request or task arrives</span></li>
+        <li style="--k:1"><span>A webhook wakes the right agent</span></li>
+        <li style="--k:2"><span>It pulls team history from pgvector</span></li>
+        <li style="--k:3"><span>A review or estimate is written back</span></li>
+        <li style="--k:4"><span>A nightly job learns from finished work</span></li>
+      </ol>
+    </div>
+    <div class="b-built hack-col">
+      <h3 class="hack-h">What I built</h3>
+      <ul class="hack-list b-list">
+        <li>Designed and built the AI effort-estimation engine end to end, from the Azure DevOps webhook to hour estimates with confidence scores written back to every task.</li>
+        <li>Engineered similarity search over the team’s past work with PostgreSQL and pgvector, combined with each developer’s real pace.</li>
+        <li>Built a nightly learning loop that compares predictions with actual hours, so estimates sharpen over time.</li>
+        <li>Took the platform to deployment and shipped the English dashboard.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="recognition" class="recognition" data-route="/recognition" data-chapter="3">
+  <div class="container recog">
+    <h2 class="section-title">Recognition.</h2>
+    <div class="paper">
+      <button type="button" class="cert" data-full="./icci-cert.webp" aria-label="Open the Best Paper certificate">
+        <img src="./icci-cert.webp" alt="ICCI 2024 Best Paper Award certificate from SVNIT Surat and the Soft Computing Research Society" width="1400" height="989" loading="lazy">
+      </button>
+      <div class="paper-copy">
+        <p class="win-badge"><span aria-hidden="true">🏅</span> Best Paper Award · ICCI 2024</p>
+        <h3 class="paper-title">Stochastic Particle Swarm Optimization with Bayesian Inference for Hyperparameter Optimization in CNN for Image Classification</h3>
+        <p class="paper-meta">5th International Conference on Computational Intelligence · SVNIT Surat · Dec 2024 · Computational Intelligence and Cyber Security category</p>
+        <p class="paper-line">Tuning a neural network by hand is slow guesswork. Our method lets a swarm of candidate settings search for the best ones, with Bayesian inference steering the swarm, so image-classification models find strong configurations with far less trial and error. Co-authored by a team of six and published by Springer.</p>
+        <a class="btn" href="https://link.springer.com/chapter/10.1007/978-981-96-4539-8_36" target="_blank" rel="noopener">Read the paper on Springer ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews" data-route="/reviews">
+  <div class="container">
+    <h2 class="section-title">In their words.</h2>
+    <p class="rv-note">What my managers, evaluators and teammates at RootQuotient have said, from internship to today.</p>
+  </div>
+  <div class="rv-plane">
+    <div class="rv-rows">
+      <div class="rv-row">
+        <div class="rv-track">
+          <figure class="rv">
+            <blockquote>Vaishnev has improved a lot and his contribution to [the] project was massive considering his experience.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">SS</span><span class="rv-who"><b>Siddharth Shanmugaraj</b><span>Project Evaluator · RootQuotient</span></span><span class="rv-tag">Internship review</span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>[The project] required significant new technical learning and Vaishnev adapted to these demands without hesitation. The willingness to embrace new concepts is a core strength.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">KR</span><span class="rv-who"><b>Karthick Raj Ravi</b><span>Reporting Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>Vaishnev takes strong ownership of critical tasks, including POCs and complex implementations… demonstrating strong learning ability and execution speed.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">SR</span><span class="rv-who"><b>Sivaraman R</b><span>Matrix Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>He has been highly collaborative with the team and makes sure to share his knowledge and communicate his points clearly.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">PA</span><span class="rv-who"><b>Prakriti Agarwal</b><span>Matrix Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>Your ability to quickly adapt to new technologies and your clarity in communication are truly impressive.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">GK</span><span class="rv-who"><b>Gopikasri</b><span>Teammate · RootQuotient</span></span><span class="rv-tag">Work anniversary</span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>Vaishnev has improved a lot and his contribution to [the] project was massive considering his experience.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">SS</span><span class="rv-who"><b>Siddharth Shanmugaraj</b><span>Project Evaluator · RootQuotient</span></span><span class="rv-tag">Internship review</span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>[The project] required significant new technical learning and Vaishnev adapted to these demands without hesitation. The willingness to embrace new concepts is a core strength.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">KR</span><span class="rv-who"><b>Karthick Raj Ravi</b><span>Reporting Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>Vaishnev takes strong ownership of critical tasks, including POCs and complex implementations… demonstrating strong learning ability and execution speed.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">SR</span><span class="rv-who"><b>Sivaraman R</b><span>Matrix Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>He has been highly collaborative with the team and makes sure to share his knowledge and communicate his points clearly.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">PA</span><span class="rv-who"><b>Prakriti Agarwal</b><span>Matrix Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>Your ability to quickly adapt to new technologies and your clarity in communication are truly impressive.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">GK</span><span class="rv-who"><b>Gopikasri</b><span>Teammate · RootQuotient</span></span><span class="rv-tag">Work anniversary</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="rv-row rv-rev">
+        <div class="rv-track">
+          <figure class="rv">
+            <blockquote>Vaishnev has delivered consistently across changing projects and unfamiliar stacks while maintaining good speed and ownership.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">MS</span><span class="rv-who"><b>Mohammed Safwaan</b><span>Dotted Line Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>Demonstrates impressive technical versatility for an engineer with less than 2 years of experience… Consistently completes tasks on or before estimates.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">TS</span><span class="rv-who"><b>Thiyanesh Sathiyamoorthy</b><span>Reporting Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>He documents flows clearly, which helps improve team understanding and alignment.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">SR</span><span class="rv-who"><b>Sivaraman R</b><span>Matrix Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <blockquote>Your dedication, positive attitude, and consistent efforts make a real difference every day.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">MK</span><span class="rv-who"><b>Manikandan</b><span>Teammate · RootQuotient</span></span><span class="rv-tag">Work anniversary</span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>Vaishnev has delivered consistently across changing projects and unfamiliar stacks while maintaining good speed and ownership.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">MS</span><span class="rv-who"><b>Mohammed Safwaan</b><span>Dotted Line Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>Demonstrates impressive technical versatility for an engineer with less than 2 years of experience… Consistently completes tasks on or before estimates.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">TS</span><span class="rv-who"><b>Thiyanesh Sathiyamoorthy</b><span>Reporting Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>He documents flows clearly, which helps improve team understanding and alignment.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">SR</span><span class="rv-who"><b>Sivaraman R</b><span>Matrix Manager · RootQuotient</span></span></figcaption>
+          </figure>
+          <figure class="rv" aria-hidden="true">
+            <blockquote>Your dedication, positive attitude, and consistent efforts make a real difference every day.</blockquote>
+            <figcaption><span class="rv-av" aria-hidden="true">MK</span><span class="rv-who"><b>Manikandan</b><span>Teammate · RootQuotient</span></span><span class="rv-tag">Work anniversary</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="career" class="career" data-route="/career" data-chapter="4">
+  <div class="container">
+    <h2 class="section-title">Experience.</h2>
+  </div>
+  <div class="container career-in">
+    <ol class="commits">
+      <li><time>Now</time><p><b>Current</b> building Snowflake pipelines for an SAP migration at a global industrial manufacturer</p></li>
+      <li><time>Now</time><p><b>Learning</b> building with AI agents, RAG and MCP</p></li>
+      <li><time>May to Jun 2026</time><p><b>Certified</b> four Anthropic courses: <span class="c-certs"><a href="https://verify.skilljar.com/c/f5i2prqf73je" target="_blank" rel="noopener">Building with the Claude API</a> · <a href="https://verify.skilljar.com/c/vn2bweuzsh2d" target="_blank" rel="noopener">Model Context Protocol</a> · <a href="https://verify.skilljar.com/c/5psittbqoaiv" target="_blank" rel="noopener">Claude Code in Action</a> · <a href="https://verify.skilljar.com/c/5fsnddx7rjsi" target="_blank" rel="noopener">Agent Skills</a></span></p></li>
+      <li data-shots="anniv"><time>Jan 2026</time><p><b>Milestone</b> one year at RootQuotient</p><div class="c-thumbs"><button class="snap s-anniv" type="button" data-full="./rq-anniv.webp" data-alt="RootQuotient post celebrating my first year, as SDE I"><img src="./rq-anniv.webp" width="780" height="880" alt="RootQuotient post celebrating my first year, as SDE I" loading="lazy" decoding="async"><span class="cap">one year at RQ</span></button></div></li>
+      <li><time>2025 to now</time><p><b>Client work</b> shipped across eight client projects at RootQuotient</p></li>
+      <li data-shots="grad"><time>Jul 2025</time><p><b>Education</b> graduated B.E. Computer Science, PSG College of Technology</p><div class="c-thumbs"><button class="snap s-stage" type="button" data-full="./grad-stage.webp" data-alt="Receiving my B.E. degree on stage at the PSG College of Technology award ceremony, 18 July 2025"><img src="./grad-stage.webp" width="1200" height="898" alt="Receiving my B.E. degree on stage at the PSG College of Technology award ceremony, 18 July 2025" loading="lazy" decoding="async"><span class="cap">degree day · Jul 2025</span></button><button class="snap s-port" type="button" data-full="./grad-portrait.webp" data-alt="Holding my degree folder from PSG College of Technology"><img src="./grad-portrait.webp" width="900" height="1271" alt="Holding my degree folder from PSG College of Technology" loading="lazy" decoding="async"><span class="cap">PSG Tech</span></button></div></li>
+      <li><time>Jul 2025</time><p><b>Role</b> Software Development Engineer I, full time</p></li>
+      <li data-shots="intern"><time>Jan 2025</time><p><b>Internship</b> joined RootQuotient as an SDE intern</p><div class="c-thumbs"><button class="snap s-rq" type="button" data-full="./rq-intern.webp" data-alt="RootQuotient welcome post for me as a new SDE intern"><img src="./rq-intern.webp" width="900" height="900" alt="RootQuotient welcome post for me as a new SDE intern" loading="lazy" decoding="async"><span class="cap">day one · RQ</span></button></div></li>
+      <li><time>Dec 2024</time><p><b>Award</b> Best Paper Award, ICCI 2024</p></li>
+      <li><time>Jan 2024</time><p><b>Internship</b> project intern at AES Technologies, CRM features in ASP.NET</p></li>
+    </ol>
+    <aside class="c-photos" aria-label="Photos from these moments">
+      <div class="c-set" data-set="grad"><button class="snap s-stage" type="button" data-full="./grad-stage.webp" data-alt="Receiving my B.E. degree on stage at the PSG College of Technology award ceremony, 18 July 2025"><img src="./grad-stage.webp" width="1200" height="898" alt="Receiving my B.E. degree on stage at the PSG College of Technology award ceremony, 18 July 2025" loading="lazy" decoding="async"><span class="cap">degree day · Jul 2025</span></button><button class="snap s-port" type="button" data-full="./grad-portrait.webp" data-alt="Holding my degree folder from PSG College of Technology"><img src="./grad-portrait.webp" width="900" height="1271" alt="Holding my degree folder from PSG College of Technology" loading="lazy" decoding="async"><span class="cap">PSG Tech</span></button></div>
+      <div class="c-set" data-set="anniv"><button class="snap s-anniv" type="button" data-full="./rq-anniv.webp" data-alt="RootQuotient post celebrating my first year, as SDE I"><img src="./rq-anniv.webp" width="780" height="880" alt="RootQuotient post celebrating my first year, as SDE I" loading="lazy" decoding="async"><span class="cap">one year at RQ</span></button></div>
+      <div class="c-set" data-set="intern"><button class="snap s-rq" type="button" data-full="./rq-intern.webp" data-alt="RootQuotient welcome post for me as a new SDE intern"><img src="./rq-intern.webp" width="900" height="900" alt="RootQuotient welcome post for me as a new SDE intern" loading="lazy" decoding="async"><span class="cap">day one · RQ</span></button></div>
+    </aside>
+  </div>
+
+</section>
+
+<section id="contact" class="contact" data-route="/contact" data-chapter="5">
+  <div class="container">
+    <h2 class="section-title huge">Let’s talk.</h2>
+    <p class="contact-sub">Have a team or a problem worth building for? I’d love to hear about it. I usually reply within a day.</p>
+    <div class="contact-in">
+      <form class="form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="f28655ab-9543-4638-a95d-6c537491119b">
+        <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send request</button>
+        <p class="form-status" role="status"></p>
+      </form>
+      <div class="console body">
+        <p class="console-head">POST /contact</p>
+<pre class="console-out" id="body-out">{
+  "name": "",
+  "email": "",
+  "message": ""
+}</pre>
+      </div>
+    </div>
+    <ul class="links">
+      <li class="mail"><a href="mailto:vaishnevprabu@gmail.com"><span class="l-k">Email</span>vaishnevprabu@gmail.com</a><button class="copy" type="button" data-copy="vaishnevprabu@gmail.com" aria-label="Copy email address">Copy</button></li>
+      <li><a href="https://linkedin.com/in/vaishnev-prabakaran" target="_blank" rel="noopener"><span class="l-k">LinkedIn</span>vaishnev-prabakaran ↗</a></li>
+      <li><a href="https://github.com/Vaishnev" target="_blank" rel="noopener"><span class="l-k">GitHub</span>Vaishnev ↗</a></li>
+      <li><a href="./resume/Vaishnev_AP_Resume.pdf" download><span class="l-k">Resume</span>Download PDF ↓</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p class="foot-name" aria-hidden="true">Vaishnev<span class="ap">.AP</span></p>
+    <div class="foot-row">
+      <p>© 2026 Vaishnev AP</p>
+      <p class="foot-built">Designed &amp; built by Vaishnev.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="./src/main.ts"></script>
+</body>
+</html>
