@@ -447,6 +447,7 @@ section { padding-block: var(--section-gap); }
 .paper-line { margin: 0; color: var(--color-ink-2); line-height: 1.6; max-width: 58ch; }
 @media (max-width: 60rem) { .paper { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); } }
 
+#about { padding-bottom: calc(var(--section-gap) * 0.4); }
 #projects { padding-bottom: calc(var(--section-gap) * 0.35); }
 #recognition { padding-block: calc(var(--section-gap) * 0.35); }
 #career { padding-top: calc(var(--section-gap) * 0.35); padding-bottom: calc(var(--section-gap) * 0.4); }
