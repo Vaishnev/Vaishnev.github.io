@@ -449,7 +449,8 @@ section { padding-block: var(--section-gap); }
 
 #projects { padding-bottom: calc(var(--section-gap) * 0.35); }
 #recognition { padding-block: calc(var(--section-gap) * 0.35); }
-#career { padding-top: calc(var(--section-gap) * 0.35); }
+#career { padding-top: calc(var(--section-gap) * 0.35); padding-bottom: calc(var(--section-gap) * 0.4); }
+#contact { padding-top: calc(var(--section-gap) * 0.4); }
 
 /* polaroids */
 .polaroid { padding: 0; background: none; box-shadow: none; perspective: 1400px; }
